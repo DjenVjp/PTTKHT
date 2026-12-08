@@ -1,0 +1,15 @@
+@import "tailwindcss" source(none);
+@source "../";
+
+@theme {
+  --font-sans: Arial, "Segoe UI", sans-serif;
+  --color-brand: #802a2e;
+  --color-accent: #b89453;
+  --color-canvas: #f6f7f8;
+  --color-surface: #ffffff;
+  --color-outline: #d9dee3;
+  --color-ink: #24323c;
+  --color-muted: #596975;
+  --color-action: #245b85;
+  --color-danger: #a23b38;
+}

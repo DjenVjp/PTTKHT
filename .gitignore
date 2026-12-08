@@ -1,0 +1,36 @@
+# Dependencies and build output
+node_modules/
+.next/
+out/
+dist/
+next-env.d.ts
+*.tsbuildinfo
+
+# Runtime, local data, uploads, and archives
+.local/
+archives/
+storage/
+uploads*
+backups/
+exports/
+*.sqlite
+*.db
+*.log
+*.mp4
+*.zip
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Test output and IDE files
+coverage/
+test-results/
+playwright-report/
+.vscode/
+.idea/
+
+# OS metadata
+.DS_Store
+Thumbs.db

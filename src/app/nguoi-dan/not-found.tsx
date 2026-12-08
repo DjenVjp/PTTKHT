@@ -1,0 +1,8 @@
+import Link from "next/link";
+
+export default function NotFound() {
+  return <main className="mx-auto w-full max-w-5xl flex-1 space-y-3 px-4 py-8 sm:px-6">
+    <h1 className="text-balance text-xl font-semibold">Không tìm thấy trang yêu cầu</h1>
+    <Link href="/tra-cuu" className="inline-flex min-h-11 items-center rounded px-2 font-semibold text-action underline hover:bg-surface focus-visible:outline-2 focus-visible:outline-action">Về trang tra cứu phạt nguội</Link>
+  </main>;
+}
