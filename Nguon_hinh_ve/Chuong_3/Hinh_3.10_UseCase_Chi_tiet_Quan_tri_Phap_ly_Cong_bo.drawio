@@ -1,0 +1,29 @@
+<mxfile host="app.diagrams.net" modified="2026-12-26T13:30:00.000Z" agent="Draw.io" version="24.7.17" type="device">
+  <diagram id="hinh-3-10" name="Hinh 3.10 - UseCase Quan tri Phap ly">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1220" pageHeight="680" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="v2" value="Hình 3.10: Biểu đồ Ca sử dụng chi tiết — Phân hệ Quản trị, Pháp lý và Công bố" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=15;fontStyle=1;fontColor=#0F172A;" vertex="1" parent="1"><mxGeometry x="40" y="16" width="1140" height="34" as="geometry" /></mxCell>
+        <mxCell id="v3" value="Phân hệ Quản trị, Danh mục pháp lý &amp; Công bố" style="swimlane;whiteSpace=wrap;html=1;startSize=32;fillColor=#E2E8F0;strokeColor=#1E293B;fontSize=11;fontStyle=1;fontColor=#0F172A;" vertex="1" parent="1"><mxGeometry x="260" y="65" width="680" height="570" as="geometry" /></mxCell>
+        <mxCell id="v4" value="Quản trị hệ thống&#xa;(ADMIN)" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#1E293B;fillColor=#FFFFFF;fontSize=11;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="80" y="160" width="40" height="70" as="geometry" /></mxCell>
+        <mxCell id="v5" value="Rà soát pháp lý&#xa;(LEGAL_REVIEW)" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#1E293B;fillColor=#FFFFFF;fontSize=11;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="80" y="430" width="40" height="70" as="geometry" /></mxCell>
+        <mxCell id="v6" value="Cán bộ Xử lý&#xa;(PROCESSOR)" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#1E293B;fillColor=#FFFFFF;fontSize=11;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="1050" y="380" width="40" height="70" as="geometry" /></mxCell>
+        <mxCell id="v7" value="Người duyệt&#xa;(APPROVER)" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#1E293B;fillColor=#FFFFFF;fontSize=11;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="1050" y="520" width="40" height="70" as="geometry" /></mxCell>
+        <mxCell id="v8" value="UC-13a: Quản trị thông tin đơn vị (OrgUnit)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1E293B;fontSize=11;fontColor=#0F172A;" vertex="1" parent="v3"><mxGeometry x="170" y="50" width="330" height="56" as="geometry" /></mxCell>
+        <mxCell id="v9" value="UC-13b: Tạo, khóa/mở khóa &amp; phân quyền" style="ellipse;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1E293B;fontSize=11;fontColor=#0F172A;" vertex="1" parent="v3"><mxGeometry x="170" y="130" width="330" height="56" as="geometry" /></mxCell>
+        <mxCell id="v10" value="UC-13c: Tra cứu nhật ký kiểm toán (AuditLog)" style="ellipse;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1E293B;fontSize=11;fontColor=#0F172A;" vertex="1" parent="v3"><mxGeometry x="170" y="210" width="330" height="56" as="geometry" /></mxCell>
+        <mxCell id="v11" value="UC-14a: Tạo, sửa &amp; lưu trữ quy tắc pháp lý" style="ellipse;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1E293B;fontSize=11;fontColor=#0F172A;" vertex="1" parent="v3"><mxGeometry x="170" y="295" width="330" height="56" as="geometry" /></mxCell>
+        <mxCell id="v12" value="UC-14b: Rà soát nội bộ quy tắc pháp lý" style="ellipse;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1E293B;fontSize=11;fontColor=#0F172A;" vertex="1" parent="v3"><mxGeometry x="170" y="380" width="330" height="56" as="geometry" /></mxCell>
+        <mxCell id="v13" value="UC-15: Tạo, trình, phê duyệt/thu hồi&#xa;phiên bản công bố tra cứu" style="ellipse;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1E293B;fontSize=11;fontColor=#0F172A;" vertex="1" parent="v3"><mxGeometry x="170" y="470" width="340" height="64" as="geometry" /></mxCell>
+        <mxCell id="e14" value="" style="endArrow=none;html=1;strokeColor=#1E293B;fontSize=10;" edge="1" parent="1" source="v4" target="v8"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+        <mxCell id="e15" value="" style="endArrow=none;html=1;strokeColor=#1E293B;fontSize=10;" edge="1" parent="1" source="v4" target="v9"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+        <mxCell id="e16" value="" style="endArrow=none;html=1;strokeColor=#1E293B;fontSize=10;" edge="1" parent="1" source="v4" target="v10"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+        <mxCell id="e17" value="" style="endArrow=none;html=1;strokeColor=#1E293B;fontSize=10;" edge="1" parent="1" source="v4" target="v11"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+        <mxCell id="e18" value="" style="endArrow=none;html=1;strokeColor=#1E293B;fontSize=10;" edge="1" parent="1" source="v5" target="v12"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+        <mxCell id="e19" value="" style="endArrow=none;html=1;strokeColor=#1E293B;fontSize=10;" edge="1" parent="1" source="v6" target="v13"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+        <mxCell id="e20" value="" style="endArrow=none;html=1;strokeColor=#1E293B;fontSize=10;" edge="1" parent="1" source="v7" target="v13"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,22 @@
+<mxfile host="app.diagrams.net" modified="2026-12-26T13:30:00.000Z" agent="Draw.io" version="24.7.17" type="device">
+  <diagram id="hinh-2-1" name="Hinh 2.1 - Co cau to chuc">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1250" pageHeight="520" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="v2" value="Hình 2.1: Sơ đồ cơ cấu tổ chức vận hành Phòng CSGT — Công an TP. Hà Nội" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=15;fontStyle=1;fontColor=#0F172A;" vertex="1" parent="1"><mxGeometry x="40" y="20" width="1160" height="34" as="geometry" /></mxCell>
+        <mxCell id="v3" value="Phòng CSGT — Công an TP. Hà Nội&#xa;(Đơn vị vận hành - OrgUnit)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E3A8A;strokeColor=#0F172A;fontSize=12;fontStyle=1;fontColor=#FFFFFF;" vertex="1" parent="1"><mxGeometry x="440" y="90" width="360" height="65" as="geometry" /></mxCell>
+        <mxCell id="v4" value="Chỉ huy / Người duyệt&#xa;(APPROVER - AuthorityProfile)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1E293B;fontSize=11;fontColor=#0F172A;" vertex="1" parent="1"><mxGeometry x="40" y="250" width="210" height="75" as="geometry" /></mxCell>
+        <mxCell id="e5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E293B;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v3" target="v4"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+        <mxCell id="v6" value="Bộ phận Tiếp nhận dữ liệu Camera&#xa;(INTAKE)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1E293B;fontSize=11;fontColor=#0F172A;" vertex="1" parent="1"><mxGeometry x="280" y="250" width="210" height="75" as="geometry" /></mxCell>
+        <mxCell id="e7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E293B;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v3" target="v6"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+        <mxCell id="v8" value="Bộ phận Xác minh chứng cứ&#xa;(VERIFIER)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1E293B;fontSize=11;fontColor=#0F172A;" vertex="1" parent="1"><mxGeometry x="520" y="250" width="210" height="75" as="geometry" /></mxCell>
+        <mxCell id="e9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E293B;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v3" target="v8"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+        <mxCell id="v10" value="Bộ phận Xử lý hồ sơ &amp; Quyết định&#xa;(PROCESSOR)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1E293B;fontSize=11;fontColor=#0F172A;" vertex="1" parent="1"><mxGeometry x="760" y="250" width="210" height="75" as="geometry" /></mxCell>
+        <mxCell id="e11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E293B;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v3" target="v10"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+        <mxCell id="v12" value="Bộ phận Quản trị hệ thống &amp; Pháp lý&#xa;(ADMIN / LEGAL_REVIEW)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1E293B;fontSize=11;fontColor=#0F172A;" vertex="1" parent="1"><mxGeometry x="1000" y="250" width="210" height="75" as="geometry" /></mxCell>
+        <mxCell id="e13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E293B;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v3" target="v12"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
