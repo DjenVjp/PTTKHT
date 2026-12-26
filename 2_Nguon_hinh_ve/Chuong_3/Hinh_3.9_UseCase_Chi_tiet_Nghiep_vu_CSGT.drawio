@@ -50,6 +50,9 @@
         <mxCell id="e45" value="&lt;&lt;include&gt;&gt;" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#334155;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="v3" source="v14" target="v19"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
         <mxCell id="e46" value="&lt;&lt;include&gt;&gt;" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#334155;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="v3" source="v16" target="v19"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
         <mxCell id="e47" value="&lt;&lt;include&gt;&gt;" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#334155;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="v3" source="v18" target="v19"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+        <mxCell id="e48" value="&lt;&lt;extend&gt;&gt;" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#334155;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="v3" source="v17" target="v15"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+        <mxCell id="e49" value="&lt;&lt;extend&gt;&gt; Mở lại xác minh" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#334155;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="v3" source="v13" target="v11"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+        <mxCell id="e50" value="&lt;&lt;extend&gt;&gt; Chuyển giao" style="endArrow=open;endSize=10;dashed=1;html=1;strokeColor=#334155;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="v3" source="v13" target="v12"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
       </root>
     </mxGraphModel>
   </diagram>
