@@ -1,36 +1,87 @@
 <mxfile host="app.diagrams.net" modified="2026-12-26T13:30:00.000Z" agent="Draw.io" version="24.7.17" type="device">
   <diagram id="hinh-2-2" name="Hinh 2.2 - Kien truc tong the">
-    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="820" math="0" shadow="0">
+    <mxGraphModel dx="1220" dy="740" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1220" pageHeight="740" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="v2" value="Hình 2.2: Sơ đồ kiến trúc tổng thể hệ thống Quản lý phạt nguội" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=15;fontStyle=1;fontColor=#0F172A;" vertex="1" parent="1"><mxGeometry x="40" y="16" width="1220" height="34" as="geometry" /></mxCell>
-        <mxCell id="v3" value="Tầng Khách (Browser Clients)" style="swimlane;whiteSpace=wrap;html=1;startSize=32;fillColor=#E2E8F0;strokeColor=#1E293B;fontSize=11;fontStyle=1;fontColor=#0F172A;" vertex="1" parent="1"><mxGeometry x="60" y="70" width="1180" height="130" as="geometry" /></mxCell>
-        <mxCell id="v4" value="Người dân&#xa;(Cổng tra cứu công khai)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;fontSize=11;fontColor=#0F172A;" vertex="1" parent="v3"><mxGeometry x="60" y="48" width="300" height="62" as="geometry" /></mxCell>
-        <mxCell id="v5" value="Công dân đã đăng nhập&#xa;(Cổng dịch vụ công dân)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;fontSize=11;fontColor=#0F172A;" vertex="1" parent="v3"><mxGeometry x="440" y="48" width="300" height="62" as="geometry" /></mxCell>
-        <mxCell id="v6" value="Cán bộ CSGT &amp; Quản trị&#xa;(Cổng nghiệp vụ nội bộ)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;fontSize=11;fontColor=#0F172A;" vertex="1" parent="v3"><mxGeometry x="820" y="48" width="300" height="62" as="geometry" /></mxCell>
-        <mxCell id="v7" value="Tầng Ứng dụng Web — Next.js App Router" style="swimlane;whiteSpace=wrap;html=1;startSize=32;fillColor=#E2E8F0;strokeColor=#1E293B;fontSize=11;fontStyle=1;fontColor=#0F172A;" vertex="1" parent="1"><mxGeometry x="60" y="250" width="1180" height="320" as="geometry" /></mxCell>
-        <mxCell id="v8" value="Bộ lọc tuyến theo cấu hình (Proxy Guard - src/proxy.ts)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#B45309;fontSize=11;fontStyle=1;" vertex="1" parent="v7"><mxGeometry x="340" y="44" width="500" height="46" as="geometry" /></mxCell>
-        <mxCell id="v9" value="Giao diện người dùng&#xa;(22 UI Pages &amp; Components)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1E293B;fontSize=11;fontColor=#0F172A;" vertex="1" parent="v7"><mxGeometry x="80" y="116" width="420" height="56" as="geometry" /></mxCell>
-        <mxCell id="v10" value="Tầng giao diện REST API&#xa;(/api/v1/* — 70 Route Handlers)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1E293B;fontSize=11;fontColor=#0F172A;" vertex="1" parent="v7"><mxGeometry x="680" y="116" width="420" height="56" as="geometry" /></mxCell>
-        <mxCell id="v11" value="11 Mô-đun Nghiệp vụ (Modular Monolith - src/modules/*)" style="swimlane;whiteSpace=wrap;html=1;startSize=26;fillColor=#F1F5F9;strokeColor=#475569;fontSize=11;fontStyle=1;" vertex="1" parent="v7"><mxGeometry x="80" y="200" width="1020" height="102" as="geometry" /></mxCell>
-        <mxCell id="v12" value="Xác thực &amp; Quản trị" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;fontSize=11;fontColor=#0F172A;" vertex="1" parent="v11"><mxGeometry x="20" y="38" width="180" height="48" as="geometry" /></mxCell>
-        <mxCell id="v13" value="Tiếp nhận &amp; Xác minh" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;fontSize=11;fontColor=#0F172A;" vertex="1" parent="v11"><mxGeometry x="220" y="38" width="180" height="48" as="geometry" /></mxCell>
-        <mxCell id="v14" value="Hồ sơ &amp; Thông báo" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;fontSize=11;fontColor=#0F172A;" vertex="1" parent="v11"><mxGeometry x="420" y="38" width="180" height="48" as="geometry" /></mxCell>
-        <mxCell id="v15" value="Thủ tục, QĐ &amp; Pháp lý" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;fontSize=11;fontColor=#0F172A;" vertex="1" parent="v11"><mxGeometry x="620" y="38" width="180" height="48" as="geometry" /></mxCell>
-        <mxCell id="v16" value="Công bố, Công dân &amp; KPI" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;fontSize=11;fontColor=#0F172A;" vertex="1" parent="v11"><mxGeometry x="820" y="38" width="180" height="48" as="geometry" /></mxCell>
-        <mxCell id="e17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E293B;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="v7" source="v8" target="v9"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
-        <mxCell id="e18" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E293B;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="v7" source="v8" target="v10"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
-        <mxCell id="e19" value="HTTPS / JSON" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E293B;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="v7" source="v9" target="v10"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
-        <mxCell id="e20" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E293B;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="v7" source="v10" target="v11"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
-        <mxCell id="v21" value="Tầng Dữ liệu &amp; Lưu trữ bền vững" style="swimlane;whiteSpace=wrap;html=1;startSize=32;fillColor=#E2E8F0;strokeColor=#1E293B;fontSize=11;fontStyle=1;fontColor=#0F172A;" vertex="1" parent="1"><mxGeometry x="60" y="620" width="1180" height="150" as="geometry" /></mxCell>
-        <mxCell id="v22" value="PostgreSQL 16–18 (Prisma 7 ORM)&#xa;57 bảng · 30 enum · 23 migrations · ACID" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#DCFCE7;strokeColor=#166534;fontSize=11;fontStyle=1;" vertex="1" parent="v21"><mxGeometry x="160" y="48" width="380" height="80" as="geometry" /></mxCell>
-        <mxCell id="v23" value="Kho lưu trữ tệp cục bộ (NTFS)&#xa;Ảnh chứng cứ PNG/JPEG + đối chiếu SHA-256" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#E0E7FF;strokeColor=#3730A3;fontSize=11;fontStyle=1;" vertex="1" parent="v21"><mxGeometry x="640" y="48" width="380" height="80" as="geometry" /></mxCell>
-        <mxCell id="e24" value="HTTPS / Cookie" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E293B;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v4" target="v8"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
-        <mxCell id="e25" value="HTTPS / Cookie" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E293B;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v5" target="v8"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
-        <mxCell id="e26" value="HTTPS / Cookie" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E293B;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v6" target="v8"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
-        <mxCell id="e27" value="PrismaPg / SQL" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E293B;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v11" target="v22"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
-        <mxCell id="e28" value="Đọc / Ghi SHA-256" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E293B;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v11" target="v23"><mxGeometry relative="1" as="geometry"></mxGeometry></mxCell>
+        <mxCell id="v3" value="Tầng Khách (Browser Clients)" style="swimlane;whiteSpace=wrap;html=1;startSize=32;fillColor=#E2E8F0;strokeColor=#1E293B;fontSize=14;fontStyle=1;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="1180" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="v4" value="Người dân&#10;(Cổng tra cứu công khai)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;fontSize=14;fontColor=#0F172A;" vertex="1" parent="v3">
+          <mxGeometry x="60" y="48" width="300" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="v5" value="Công dân đã đăng nhập&#10;(Cổng dịch vụ công dân)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;fontSize=14;fontColor=#0F172A;" vertex="1" parent="v3">
+          <mxGeometry x="440" y="48" width="300" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="v6" value="Cán bộ CSGT &amp; Quản trị&#10;(Cổng nghiệp vụ nội bộ)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;fontSize=14;fontColor=#0F172A;" vertex="1" parent="v3">
+          <mxGeometry x="820" y="48" width="300" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="v7" value="Tầng Ứng dụng Web — Next.js App Router" style="swimlane;whiteSpace=wrap;html=1;startSize=32;fillColor=#E2E8F0;strokeColor=#1E293B;fontSize=14;fontStyle=1;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="20" y="200" width="1180" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="v8" value="Bộ lọc tuyến theo cấu hình (Proxy Guard - src/proxy.ts)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#B45309;fontSize=14;fontStyle=1;" vertex="1" parent="v7">
+          <mxGeometry x="340" y="44" width="500" height="46" as="geometry" />
+        </mxCell>
+        <mxCell id="v9" value="Giao diện người dùng&#10;(22 UI Pages &amp; Components)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1E293B;fontSize=14;fontColor=#0F172A;" vertex="1" parent="v7">
+          <mxGeometry x="80" y="116" width="420" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="v10" value="Tầng giao diện REST API&#10;(/api/v1/* — 70 Route Handlers)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#1E293B;fontSize=14;fontColor=#0F172A;" vertex="1" parent="v7">
+          <mxGeometry x="680" y="116" width="420" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="v11" value="11 Mô-đun Nghiệp vụ (Modular Monolith - src/modules/*)" style="swimlane;whiteSpace=wrap;html=1;startSize=26;fillColor=#F1F5F9;strokeColor=#475569;fontSize=14;fontStyle=1;" vertex="1" parent="v7">
+          <mxGeometry x="80" y="200" width="1020" height="102" as="geometry" />
+        </mxCell>
+        <mxCell id="v12" value="Xác thực &amp; Quản trị" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;fontSize=14;fontColor=#0F172A;" vertex="1" parent="v11">
+          <mxGeometry x="20" y="38" width="180" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="v13" value="Tiếp nhận &amp; Xác minh" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;fontSize=14;fontColor=#0F172A;" vertex="1" parent="v11">
+          <mxGeometry x="220" y="38" width="180" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="v14" value="Hồ sơ &amp; Thông báo" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;fontSize=14;fontColor=#0F172A;" vertex="1" parent="v11">
+          <mxGeometry x="420" y="38" width="180" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="v15" value="Thủ tục, QĐ &amp; Pháp lý" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;fontSize=14;fontColor=#0F172A;" vertex="1" parent="v11">
+          <mxGeometry x="620" y="38" width="180" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="v16" value="Công bố, Công dân &amp; KPI" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#1E293B;fontSize=14;fontColor=#0F172A;" vertex="1" parent="v11">
+          <mxGeometry x="820" y="38" width="180" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="e17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E293B;fontSize=12;labelBackgroundColor=#FFFFFF;" edge="1" parent="v7" source="v8" target="v9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e18" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E293B;fontSize=12;labelBackgroundColor=#FFFFFF;" edge="1" parent="v7" source="v8" target="v10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" value="HTTPS / JSON" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E293B;fontSize=12;labelBackgroundColor=#FFFFFF;" edge="1" parent="v7" source="v9" target="v10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e20" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E293B;fontSize=12;labelBackgroundColor=#FFFFFF;" edge="1" parent="v7" source="v10" target="v11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="v21" value="Tầng Dữ liệu &amp; Lưu trữ bền vững" style="swimlane;whiteSpace=wrap;html=1;startSize=32;fillColor=#E2E8F0;strokeColor=#1E293B;fontSize=14;fontStyle=1;fontColor=#0F172A;" vertex="1" parent="1">
+          <mxGeometry x="20" y="570" width="1180" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="v22" value="PostgreSQL 16–18 (Prisma 7 ORM)&#10;57 bảng · 30 enum · 23 migrations · ACID" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#DCFCE7;strokeColor=#166534;fontSize=14;fontStyle=1;" vertex="1" parent="v21">
+          <mxGeometry x="160" y="48" width="380" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="v23" value="Kho lưu trữ tệp cục bộ (NTFS)&#10;Ảnh chứng cứ PNG/JPEG + đối chiếu SHA-256" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=14;fillColor=#E0E7FF;strokeColor=#3730A3;fontSize=14;fontStyle=1;" vertex="1" parent="v21">
+          <mxGeometry x="640" y="48" width="380" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e24" value="HTTPS / Cookie" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E293B;fontSize=12;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v4" target="v8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e25" value="HTTPS / Cookie" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E293B;fontSize=12;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v5" target="v8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e26" value="HTTPS / Cookie" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E293B;fontSize=12;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v6" target="v8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e27" value="PrismaPg / SQL" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E293B;fontSize=12;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v11" target="v22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e28" value="Đọc / Ghi SHA-256" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#1E293B;fontSize=12;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="v11" target="v23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
